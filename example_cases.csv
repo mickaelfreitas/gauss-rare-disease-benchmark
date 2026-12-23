@@ -1,0 +1,6 @@
+case_id,phenotype,hpo_ids,sex,age_of_onset,orpha_code,omim_id,gene_symbol,disease_name
+NG-00001,hepatoesplenomegalia;trombocitopenia;dor óssea;anemia,,female,childhood,,230800,GBA1,
+NG-00002,ataxia;neuropatia periférica;atrofia óptica,,male,adult,,165500,OPA1,
+NG-00003,,HP:0001250;HP:0001263;HP:0000252,male,neonatal,ORPHA:1934,,,
+NG-00004,febre recorrente;serosite;artralgia;erisipela,,female,childhood,,249100,MEFV,
+NG-00005,baixa estatura;pterígio cervical;estenose pulmonar,HP:0004322,male,neonatal,,163950,PTPN11,Síndrome de Noonan
